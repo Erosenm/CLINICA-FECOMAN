@@ -1,0 +1,139 @@
+:root {
+    --accent-color: #198754;
+    --success-hover: #146c43;
+    --text-dark: #555;
+    --border-color: #eaeaea;
+    --shadow-light: 0 2px 4px rgba(0,0,0,0.1);
+    --shadow-medium: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.sombra_nav {
+    box-shadow: var(--shadow-light);
+    transition: box-shadow 0.3s ease;
+}
+
+.titulo {
+    font-size: 4rem; /* Título más grande y legible */
+    font-weight: 700;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.texto_intro {
+    color: var(--text-dark);
+    font-size: 1.2rem;
+    margin: 1.5rem 0;
+    text-align: center;
+}
+
+.boton_verde {
+    background-color: var(--accent-color);
+    color: white;
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+}
+
+.boton_verde:hover {
+    background-color: var(--success-hover);
+    box-shadow: var(--shadow-medium);
+}
+
+.boton_blanco {
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+}
+
+.boton_blanco:hover {
+    background-color: var(--accent-color);
+    color: white;
+    box-shadow: var(--shadow-medium);
+}
+
+.img_bytemasters {
+    border-radius: 12px;
+    max-height: 600px;
+    object-fit: cover;
+    box-shadow: var(--shadow-light);
+    transition: transform 0.3s ease;
+    width: 100%;
+}
+
+.img_bytemasters:hover {
+    transform: scale(1.05);
+}
+
+.borde_simple {
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: var(--shadow-light);
+    transition: all 0.3s ease;
+}
+
+.borde_simple:hover {
+    box-shadow: var(--shadow-medium);
+    transform: translateY(-5px);
+}
+
+.bg-light {
+    background: url('public/imgs/fondo-loginf.jpg') center/cover no-repeat;
+}
+
+#quienes .section-title {
+    text-align: center;
+    color: var(--accent-color);
+    font-size: 2.5rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+#contacto .container {
+    background-color: beige;
+    border: 1px solid var(--success-hover);
+    border-radius: 15px;
+    box-shadow: var(--shadow-light);
+}
+
+#contacto .enviar .btn {
+    background-color: var(--accent-color);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+    transition: all 0.3s ease;
+}
+
+#contacto .enviar .btn:hover {
+    background-color: #157347;
+    box-shadow: var(--shadow-medium);
+}
+
+.linea-verde {
+    border: none;
+    height: 4px;
+    background-color: var(--accent-color);
+    width: 80px;
+    margin: 2rem auto;
+    border-radius: 2px;
+    box-shadow: var(--shadow-light);
+}
+
+.hero-section {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
